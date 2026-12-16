@@ -1,0 +1,8 @@
+{
+  "name": "Sergel Perú — Bombas de Agua y Mini-ERP",
+  "description": "Plataforma web comercial Mobile-First para venta y cotización técnica de bombas de agua en Perú, integrada con Mini-ERP de inventario Kardex, cobranzas y control SUNAT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
