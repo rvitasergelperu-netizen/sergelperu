@@ -1,11 +1,11 @@
 {
-  "projectId": "evocative-radio-q5p7n",
-  "appId": "1:423440866105:web:a70dd0ec34d7185f46a6e8",
-  "apiKey": "AIzaSyA6kUu6ihMf43i21Lx6LCuVnf92nm6Ol5Y",
-  "authDomain": "evocative-radio-q5p7n.firebaseapp.com",
-  "storageBucket": "evocative-radio-q5p7n.firebasestorage.app",
-  "messagingSenderId": "423440866105",
-  "measurementId": "",
-  "oAuthClientId": "423440866105-g8cf6fjeusm3g9ijk7a03cf2uv7ojgq1.apps.googleusercontent.com",
+  "projectId": "sergelperu",
+  "appId": "1:695992883730:web:abf7ba52f3cd9ecaa556cb",
+  "apiKey": "AIzaSyDrqWuRJMOiTJqlzheWTdMwnZridpntaZc",
+  "authDomain": "sergelperu.firebaseapp.com",
+  "storageBucket": "sergelperu.firebasestorage.app",
+  "messagingSenderId": "695992883730",
+  "measurementId": "G-7WR9P2D3W0",
+  "oAuthClientId": "",
   "recaptchaSiteKey": ""
 }
