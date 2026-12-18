@@ -682,7 +682,15 @@ async function startServer() {
   } else {
     const distPath = path.resolve(process.cwd(), 'dist');
     app.use(express.static(distPath));
-    app.get('/{*path}', (_req, res) => {
+    app.get('*', (req, res) => {
+      if (
+        req.path.startsWith('/api/') ||
+        req.path.startsWith('/uploads/') ||
+        req.path.startsWith('/data/')
+      ) {
+        res.status(404).json({ error: 'Recurso no encontrado.' });
+        return;
+      }
       res.sendFile(path.join(distPath, 'index.html'));
     });
   }
